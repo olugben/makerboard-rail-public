@@ -1,0 +1,9 @@
+<h1>All Posts</h1>
+<ul>
+  <% @posts.each do |post| %>
+    <li>
+      <strong><%= link_to post.title, post_path(post) %></strong><br>
+      by <%= post.user.name %>
+    </li>
+  <% end %>
+</ul>
